@@ -1,0 +1,31 @@
+SHANK 2 NO NEW 3DS
+Precisa de New 3DS, New 3DS XL ou New 2DS XL desbloqueado
+Adaptacao: Nameless99_Afro, Malolo
+
+INSTALAR
+1. Copie a pasta cias para o cartao SD.
+2. Abra o FBI > SD > cias > Shank2.cia > Install CIA.
+3. Volte ao menu HOME e abra o jogo.
+Ou, sem CIA: copie a pasta 3ds (dentro de PASTA_so_se_nao_usar_o_CIA) para a raiz do cartao e use o Homebrew Launcher.
+O som precisa de sdmc:/3ds/dspfirm.cdc (crie-o uma vez com o DSP1).
+
+COMANDOS
+Botao deslizante ou direcional: mover   B: pular, saltar de parede em parede
+Y: faca (cima + Y lanca o inimigo)      X: arma pesada, ou a arma apanhada
+R: arma de longe                        L: apanhar, soltar refem, usar; bote
+A: agarrar e contra-atacar              ZR ou C-stick: esquivar
+ZL ou SELECT: granada                   START: pausa e troca de armas, saltar filme
+Tocar na tela de baixo: imagem nitida ou normal
+Escadas e postes: cima ou baixo. Cabos: salte para eles e deslize.
+Facas de arremesso: segure R e solte. 1 segundo lanca 2 facas fortes; 1 segundo e meio lanca 3.
+
+OPCOES
+Menu inicial ou pausa > Opcoes: idioma (Portugues / English), dificuldade, volume, comandos.
+
+MENU DE TESTES (fase, ponto, armas, dificuldade e vida infinita; nada e gravado)
+No menu inicial ou na pausa, aperte no direcional:
+CIMA CIMA BAIXO BAIXO ESQUERDA DIREITA ESQUERDA DIREITA
+
+Se algo correr mal, veja SD:/3ds/Shank2/registro.txt
+
+Esta versao foi feita da sua copia do jogo. E so para si: nao a partilhe.
